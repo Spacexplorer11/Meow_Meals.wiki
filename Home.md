@@ -1,6 +1,6 @@
 # Welcome to the Meow Meals wiki!
 This wiki has helpful information about the Meow Meals mod.  
-You can access the information about the different items and their crafting recipes.  
+You can access the information about the different items and their [crafting recipes](https://github.com/Spacexplorer11/Meow_Meals/wiki/Crafting-Recipes).  
 
 ## Items
 As of now, there are 4 unique items:  
