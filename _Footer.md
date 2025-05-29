@@ -1,0 +1,1 @@
+This mod was created by Akaalroop Singh in 2025 for the [Hackcraft Hacklub Event](https://hackcraft.hackclub.com/).
