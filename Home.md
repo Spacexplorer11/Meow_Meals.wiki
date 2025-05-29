@@ -16,8 +16,8 @@ As of now, there are 4 unique items:
 * Smoked Rabbit
 ![smoked_rabbit](https://github.com/user-attachments/assets/b213785b-29e8-4f0e-89bf-e72e3f47094d)  
 
-As well, this mod allows cats to eat _cooked rabbit_ and _tropical fish_.  
-### All these items are **not** edible by players.  
+As well, this mod allows cats to eat _cooked rabbit_ and _tropical fish_.   
+All these items are **not** edible by players.
 ## Developers
 If you would like to contribute to this mod, please feel free!  
 For information on the namespaces used and other information, please access the data page
