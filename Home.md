@@ -20,4 +20,3 @@ As well, this mod allows cats to eat _cooked rabbit_ and _tropical fish_.
 All these items are **not** edible by players.
 ## Developers
 If you would like to contribute to this mod, please feel free!  
-For information on the namespaces used and other information, please access the data page
